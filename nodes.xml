@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <!-- x,y are planar meters, converted from the original lat/lon so the
+         layout matches your original junction geometry -->
+    <node id="J1"       x="0.00"   y="0.00"    type="traffic_light"/>
+    <node id="J2"       x="96.09"  y="276.35"  type="traffic_light"/>
+    <node id="J3"       x="288.28" y="552.70"  type="traffic_light"/>
+    <node id="J4"       x="528.51" y="773.78"  type="traffic_light"/>
+    <node id="HOSPITAL" x="768.75" y="1105.40" type="traffic_light"/>
+</nodes>

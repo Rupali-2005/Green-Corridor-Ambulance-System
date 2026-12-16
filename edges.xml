@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- length="..." explicitly overrides geometry so distances match
+         your original `roads` dict exactly (400, 500, 450, 350 m) -->
+    <edge id="J1_to_J2" from="J1" to="J2" numLanes="1" speed="13.9" length="400"/>
+    <edge id="J2_to_J1" from="J2" to="J1" numLanes="1" speed="13.9" length="400"/>
+
+    <edge id="J2_to_J3" from="J2" to="J3" numLanes="1" speed="13.9" length="500"/>
+    <edge id="J3_to_J2" from="J3" to="J2" numLanes="1" speed="13.9" length="500"/>
+
+    <edge id="J3_to_J4" from="J3" to="J4" numLanes="1" speed="13.9" length="450"/>
+    <edge id="J4_to_J3" from="J4" to="J3" numLanes="1" speed="13.9" length="450"/>
+
+    <edge id="J4_to_HOSPITAL" from="J4" to="HOSPITAL" numLanes="1" speed="13.9" length="350"/>
+    <edge id="HOSPITAL_to_J4" from="HOSPITAL" to="J4" numLanes="1" speed="13.9" length="350"/>
+</edges>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-11T19:54:15.563292+05:30 by Eclipse SUMO netconvert 1.27.1
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="nodes.xml"/>
+        <edge-files value="edges.xml"/>
+    </input>
+
+    <output>
+        <output-file value="greencorridor.net.xml"/>
+    </output>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,768.75,1105.40" origBoundary="0.00,0.00,768.75,1105.40" projParameter="!"/>
+
+    <edge id=":HOSPITAL_0" function="internal">
+        <lane id=":HOSPITAL_0_0" index="0" speed="3.65" length="4.67" shape="770.05,1104.46 770.10,1105.90 769.69,1106.70 768.81,1106.84 767.45,1106.34"/>
+    </edge>
+    <edge id=":J1_0" function="internal">
+        <lane id=":J1_0_0" index="0" speed="3.65" length="4.67" shape="-1.51,0.53 -1.15,-0.87 -0.53,-1.51 0.36,-1.40 1.51,-0.53"/>
+    </edge>
+    <edge id=":J2_0" function="internal">
+        <lane id=":J2_0_0" index="0" speed="13.90" length="1.31" shape="95.03,277.62 94.81,277.30 94.67,277.07 94.57,276.83 94.43,276.46"/>
+    </edge>
+    <edge id=":J2_1" function="internal">
+        <lane id=":J2_1_0" index="0" speed="13.90" length="0.44" shape="97.46,275.41 97.50,275.53 97.54,275.61 97.58,275.69 97.65,275.80"/>
+    </edge>
+    <edge id=":J3_0" function="internal">
+        <lane id=":J3_0_0" index="0" speed="13.90" length="1.05" shape="287.46,554.12 287.23,553.90 287.08,553.75 286.95,553.58 286.77,553.32"/>
+    </edge>
+    <edge id=":J3_1" function="internal">
+        <lane id=":J3_1_0" index="0" speed="13.90" length="0.35" shape="289.39,551.50 289.45,551.58 289.50,551.64 289.55,551.69 289.62,551.76"/>
+    </edge>
+    <edge id=":J4_0" function="internal">
+        <lane id=":J4_0_0" index="0" speed="13.90" length="0.32" shape="527.40,774.98 527.35,774.90 527.31,774.85 527.26,774.80 527.19,774.74"/>
+    </edge>
+    <edge id=":J4_1" function="internal">
+        <lane id=":J4_1_0" index="0" speed="13.90" length="0.96" shape="529.36,772.39 529.57,772.58 529.70,772.72 529.83,772.87 529.99,773.10"/>
+    </edge>
+
+    <edge id="HOSPITAL_to_J4" from="HOSPITAL" to="J4" priority="-1" length="350.00">
+        <lane id="HOSPITAL_to_J4_0" index="0" speed="13.90" length="350.00" shape="767.45,1106.34 527.40,774.98"/>
+    </edge>
+    <edge id="J1_to_J2" from="J1" to="J2" priority="-1" length="400.00">
+        <lane id="J1_to_J2_0" index="0" speed="13.90" length="400.00" shape="1.51,-0.53 97.46,275.41"/>
+    </edge>
+    <edge id="J2_to_J1" from="J2" to="J1" priority="-1" length="400.00">
+        <lane id="J2_to_J1_0" index="0" speed="13.90" length="400.00" shape="94.43,276.46 -1.51,0.53"/>
+    </edge>
+    <edge id="J2_to_J3" from="J2" to="J3" priority="-1" length="500.00">
+        <lane id="J2_to_J3_0" index="0" speed="13.90" length="500.00" shape="97.65,275.80 289.39,551.50"/>
+    </edge>
+    <edge id="J3_to_J2" from="J3" to="J2" priority="-1" length="500.00">
+        <lane id="J3_to_J2_0" index="0" speed="13.90" length="500.00" shape="286.77,553.32 95.03,277.62"/>
+    </edge>
+    <edge id="J3_to_J4" from="J3" to="J4" priority="-1" length="450.00">
+        <lane id="J3_to_J4_0" index="0" speed="13.90" length="450.00" shape="289.62,551.76 529.36,772.39"/>
+    </edge>
+    <edge id="J4_to_HOSPITAL" from="J4" to="HOSPITAL" priority="-1" length="350.00">
+        <lane id="J4_to_HOSPITAL_0" index="0" speed="13.90" length="350.00" shape="529.99,773.10 770.05,1104.46"/>
+    </edge>
+    <edge id="J4_to_J3" from="J4" to="J3" priority="-1" length="450.00">
+        <lane id="J4_to_J3_0" index="0" speed="13.90" length="450.00" shape="527.19,774.74 287.46,554.12"/>
+    </edge>
+
+    <tlLogic id="HOSPITAL" type="static" programID="0" offset="0">
+        <phase duration="82" state="G"/>
+        <phase duration="3"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="J1" type="static" programID="0" offset="0">
+        <phase duration="82" state="G"/>
+        <phase duration="3"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="J2" type="static" programID="0" offset="0">
+        <phase duration="82" state="GG"/>
+        <phase duration="3"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+    <tlLogic id="J3" type="static" programID="0" offset="0">
+        <phase duration="82" state="GG"/>
+        <phase duration="3"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+    <tlLogic id="J4" type="static" programID="0" offset="0">
+        <phase duration="82" state="GG"/>
+        <phase duration="3"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+
+    <junction id="HOSPITAL" type="traffic_light" x="768.75" y="1105.40" incLanes="J4_to_HOSPITAL_0" intLanes=":HOSPITAL_0_0" shape="768.75,1105.40 771.34,1103.52 768.75,1105.40">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="J1" type="traffic_light" x="0.00" y="0.00" incLanes="J2_to_J1_0" intLanes=":J1_0_0" shape="0.00,0.00 -3.02,1.05 0.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="J2" type="traffic_light" x="96.09" y="276.35" incLanes="J3_to_J2_0 J1_to_J2_0" intLanes=":J2_0_0 :J2_1_0" shape="93.71,278.54 98.97,274.88 92.92,276.99 93.14,277.59 93.24,277.80 93.35,278.00 93.50,278.23">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+    <junction id="J3" type="traffic_light" x="288.28" y="552.70" incLanes="J4_to_J3_0 J2_to_J3_0" intLanes=":J3_0_0 :J3_1_0" shape="286.37,555.29 290.71,550.58 285.45,554.24 285.75,554.66 285.87,554.80 285.99,554.94 286.15,555.09">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+    <junction id="J4" type="traffic_light" x="528.51" y="773.78" incLanes="HOSPITAL_to_J4_0 J3_to_J4_0" intLanes=":J4_0_0 :J4_1_0" shape="526.11,775.92 531.29,772.16 531.01,771.78 530.90,771.65 530.79,771.53 530.64,771.39 530.44,771.21">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+
+    <connection from="HOSPITAL_to_J4" to="J4_to_J3" fromLane="0" toLane="0" via=":J4_0_0" tl="J4" linkIndex="0" dir="s" state="O"/>
+    <connection from="J1_to_J2" to="J2_to_J3" fromLane="0" toLane="0" via=":J2_1_0" tl="J2" linkIndex="1" dir="s" state="O"/>
+    <connection from="J2_to_J1" to="J1_to_J2" fromLane="0" toLane="0" via=":J1_0_0" tl="J1" linkIndex="0" dir="t" state="O"/>
+    <connection from="J2_to_J3" to="J3_to_J4" fromLane="0" toLane="0" via=":J3_1_0" tl="J3" linkIndex="1" dir="s" state="O"/>
+    <connection from="J3_to_J2" to="J2_to_J1" fromLane="0" toLane="0" via=":J2_0_0" tl="J2" linkIndex="0" dir="s" state="O"/>
+    <connection from="J3_to_J4" to="J4_to_HOSPITAL" fromLane="0" toLane="0" via=":J4_1_0" tl="J4" linkIndex="1" dir="s" state="O"/>
+    <connection from="J4_to_HOSPITAL" to="HOSPITAL_to_J4" fromLane="0" toLane="0" via=":HOSPITAL_0_0" tl="HOSPITAL" linkIndex="0" dir="t" state="O"/>
+    <connection from="J4_to_J3" to="J3_to_J2" fromLane="0" toLane="0" via=":J3_0_0" tl="J3" linkIndex="0" dir="s" state="O"/>
+
+    <connection from=":HOSPITAL_0" to="HOSPITAL_to_J4" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":J1_0" to="J1_to_J2" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":J2_0" to="J2_to_J1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J2_1" to="J2_to_J3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J3_0" to="J3_to_J2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J3_1" to="J3_to_J4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J4_0" to="J4_to_J3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J4_1" to="J4_to_HOSPITAL" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>

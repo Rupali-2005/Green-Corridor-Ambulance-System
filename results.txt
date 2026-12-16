@@ -1,0 +1,742 @@
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 4 km/h
+  t=  240s  ambulance at (402,553) speed 70 km/h
+  t=  250s  ambulance at (516,598) speed 70 km/h
+  t=  260s  ambulance at (592,598) speed 0 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  146s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 69 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  158s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ1_0': 1})
+  t=  158s  [J1_0] RECOVERY: turn 1/1 -> J0_0toJ1_0 (1 waiting)
+  t=  160s  ambulance at (242,398) speed 58 km/h
+  t=  160s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  162s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  163s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 487 m away)
+  t=  166s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,415) speed 40 km/h
+  t=  170s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_2toJ1_1': 1})
+  t=  170s  [J1_1] RECOVERY: turn 1/1 -> J1_2toJ1_1 (1 waiting)
+  t=  172s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  174s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  175s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  176s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 13s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  178s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  180s  ambulance at (402,593) speed 41 km/h
+  t=  180s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  181s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  181s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  189s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (572,598) speed 70 km/h
+  t=  192s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  192s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  192s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  194s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  197s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (766,598) speed 70 km/h
+  t=  200s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  203s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_3toJ0_3': 1})
+  t=  203s  [J0_3] RECOVERY: turn 1/1 -> J1_3toJ0_3 (1 waiting)
+  t=  210s  ambulance at (961,598) speed 70 km/h
+  t=  211s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+
+SEED 1: baseline 173 s, corridor 92 s, saved 81 s (47%), cars 200/200, extra car wait -0.7 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 1 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  146s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  157s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (255,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  169s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,426) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 485 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 14s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (571,598) speed 44 km/h
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  196s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  196s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  198s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  200s  ambulance at (684,598) speed 70 km/h
+  t=  200s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  204s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  207s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_3toJ0_3': 1})
+  t=  207s  [J0_3] RECOVERY: turn 1/1 -> J1_3toJ0_3 (1 waiting)
+  t=  210s  ambulance at (879,598) speed 70 km/h
+  t=  215s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+
+SEED 2: baseline 173 s, corridor 96 s, saved 77 s (45%), cars 200/200, extra car wait +0.5 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 0 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_0toJ2_0': 1})
+  t=  146s  [J2_0] RECOVERY: turn 1/1 -> J1_0toJ2_0 (1 waiting)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  154s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  157s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (264,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 484 m away)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  169s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,430) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 13s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (592,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (773,598) speed 45 km/h
+  t=  205s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_3toJ0_3': 1})
+  t=  205s  [J0_3] RECOVERY: turn 1/1 -> J1_3toJ0_3 (1 waiting)
+  t=  210s  ambulance at (910,598) speed 70 km/h
+  t=  213s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+
+SEED 3: baseline 173 s, corridor 94 s, saved 79 s (46%), cars 200/200, extra car wait -0.1 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 0 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  146s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  157s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (259,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 490 m away)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_2toJ1_1': 1})
+  t=  169s  [J1_1] RECOVERY: turn 1/1 -> J1_2toJ1_1 (1 waiting)
+  t=  170s  ambulance at (402,429) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 482 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 14s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  177s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (591,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (778,598) speed 52 km/h
+  t=  202s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  202s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+  t=  210s  ambulance at (971,598) speed 70 km/h
+
+SEED 4: baseline 173 s, corridor 91 s, saved 82 s (47%), cars 200/200, extra car wait -0.4 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 4 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  146s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ1_0': 1})
+  t=  157s  [J1_0] RECOVERY: turn 1/1 -> J0_0toJ1_0 (1 waiting)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (264,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 484 m away)
+  t=  165s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  169s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,430) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 13s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (590,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (776,598) speed 48 km/h
+  t=  204s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  204s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+  t=  210s  ambulance at (933,598) speed 70 km/h
+
+SEED 5: baseline 173 s, corridor 93 s, saved 80 s (46%), cars 200/200, extra car wait +1.3 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 3 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_0toJ2_0': 1})
+  t=  146s  [J2_0] RECOVERY: turn 1/1 -> J1_0toJ2_0 (1 waiting)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  154s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  157s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (264,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 484 m away)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_2toJ1_1': 1})
+  t=  169s  [J1_1] RECOVERY: turn 1/1 -> J1_2toJ1_1 (1 waiting)
+  t=  170s  ambulance at (402,430) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 13s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  177s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (590,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (779,598) speed 55 km/h
+  t=  202s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  202s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+  t=  210s  ambulance at (972,598) speed 70 km/h
+
+SEED 6: baseline 173 s, corridor 91 s, saved 82 s (47%), cars 200/200, extra car wait +2.6 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 10 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  146s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ1_0': 1})
+  t=  157s  [J1_0] RECOVERY: turn 1/1 -> J0_0toJ1_0 (1 waiting)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (264,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 484 m away)
+  t=  165s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_2toJ1_1': 1})
+  t=  169s  [J1_1] RECOVERY: turn 1/1 -> J1_2toJ1_1 (1 waiting)
+  t=  170s  ambulance at (402,430) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 13s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  177s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (592,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (776,598) speed 44 km/h
+  t=  204s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_3toJ0_3': 1})
+  t=  204s  [J0_3] RECOVERY: turn 1/1 -> J1_3toJ0_3 (1 waiting)
+  t=  210s  ambulance at (931,598) speed 70 km/h
+  t=  212s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+
+SEED 7: baseline 173 s, corridor 93 s, saved 80 s (46%), cars 200/200, extra car wait -0.3 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 0 km/h
+  t=  240s  ambulance at (402,432) speed 50 km/h
+  t=  250s  ambulance at (407,598) speed 33 km/h
+  t=  260s  ambulance at (582,598) speed 44 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_0toJ2_0': 1})
+  t=  146s  [J2_0] RECOVERY: turn 1/1 -> J1_0toJ2_0 (1 waiting)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  154s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ1_0': 1})
+  t=  157s  [J1_0] RECOVERY: turn 1/1 -> J0_0toJ1_0 (1 waiting)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (258,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 490 m away)
+  t=  165s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  169s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,428) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 483 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 14s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (590,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (776,598) speed 47 km/h
+  t=  204s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_3toJ0_3': 1})
+  t=  204s  [J0_3] RECOVERY: turn 1/1 -> J1_3toJ0_3 (1 waiting)
+  t=  210s  ambulance at (931,598) speed 70 km/h
+  t=  212s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+
+SEED 8: baseline 173 s, corridor 93 s, saved 80 s (46%), cars 200/200, extra car wait +2.9 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 0 km/h
+  t=  240s  ambulance at (402,547) speed 70 km/h
+  t=  250s  ambulance at (514,598) speed 70 km/h
+  t=  260s  ambulance at (592,598) speed 0 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_0toJ2_0': 1})
+  t=  146s  [J2_0] RECOVERY: turn 1/1 -> J1_0toJ2_0 (1 waiting)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  154s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  157s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (255,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  169s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,426) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 485 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 14s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (592,598) speed 70 km/h
+  t=  191s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  191s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  191s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  193s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  199s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  200s  ambulance at (779,598) speed 51 km/h
+  t=  202s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  202s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+  t=  210s  ambulance at (971,598) speed 70 km/h
+
+SEED 9: baseline 173 s, corridor 91 s, saved 82 s (47%), cars 200/200, extra car wait +0.4 s
+
+===== BASELINE (no corridor) =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  140s  ambulance at (202,105) speed 70 km/h
+  t=  150s  ambulance at (202,192) speed 0 km/h
+  t=  160s  ambulance at (202,192) speed 0 km/h
+  t=  170s  ambulance at (202,192) speed 0 km/h
+  t=  180s  ambulance at (202,192) speed 0 km/h
+  t=  190s  ambulance at (202,341) speed 70 km/h
+  t=  200s  ambulance at (314,398) speed 70 km/h
+  t=  210s  ambulance at (384,398) speed 0 km/h
+  t=  220s  ambulance at (384,398) speed 0 km/h
+  t=  230s  ambulance at (397,399) speed 10 km/h
+  t=  240s  ambulance at (402,449) speed 63 km/h
+  t=  250s  ambulance at (420,598) speed 45 km/h
+  t=  260s  ambulance at (590,598) speed 26 km/h
+  t=  270s  ambulance at (592,598) speed 0 km/h
+  t=  280s  ambulance at (741,598) speed 70 km/h
+  t=  290s  ambulance at (936,598) speed 70 km/h
+
+===== CORRIDOR ON =====
+Route (Dijkstra on SUMO's own network): START -> J3_0 -> J2_0 -> J1_0 -> J1_1 -> J0_1 -> J0_2 -> J0_3 -> HOSPITAL  (1499 m)
+  t=  121s  [J3_0] NORMAL -> PRE_CLEAR (ambulance 185 m away)
+  t=  121s  [J2_0] NORMAL -> PRE_CLEAR (ambulance 384 m away)
+  t=  126s  [J3_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  128s  [J3_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  128s  [J1_0] NORMAL -> PRE_CLEAR (ambulance 493 m away)
+  t=  130s  ambulance at (138,-2) speed 70 km/h
+  t=  135s  [J3_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  135s  [J3_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  137s  [J2_0] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: False)
+  t=  140s  ambulance at (202,107) speed 70 km/h
+  t=  140s  [J1_1] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  141s  [J2_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  145s  [J1_0] PRE_CLEAR -> ALL_RED (ETA 10s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  146s  [J2_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J1_0toJ2_0': 1})
+  t=  146s  [J2_0] RECOVERY: turn 1/1 -> J1_0toJ2_0 (1 waiting)
+  t=  147s  [J1_0] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  150s  ambulance at (202,301) speed 70 km/h
+  t=  150s  [J0_1] NORMAL -> PRE_CLEAR (ambulance 486 m away)
+  t=  154s  [J2_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  157s  [J1_0] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  157s  [J1_0] RECOVERY -> NORMAL (default signal program restored)
+  t=  159s  [J1_1] PRE_CLEAR -> ALL_RED (ETA 9s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  160s  ambulance at (264,398) speed 70 km/h
+  t=  161s  [J1_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  162s  [J0_2] NORMAL -> PRE_CLEAR (ambulance 484 m away)
+  t=  169s  [J1_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  169s  [J1_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  170s  ambulance at (402,430) speed 53 km/h
+  t=  171s  [J0_1] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  173s  [J0_1] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  174s  [J0_3] NORMAL -> PRE_CLEAR (ambulance 481 m away)
+  t=  175s  [J0_2] PRE_CLEAR -> ALL_RED (ETA 13s, 2 queued ahead, lead 14s, ambulance road already green: False)
+  t=  179s  [J0_2] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  180s  ambulance at (407,598) speed 33 km/h
+  t=  180s  [J0_1] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_0toJ0_1': 2, 'J0_2toJ0_1': 1})
+  t=  180s  [J0_1] RECOVERY: turn 1/2 -> J0_0toJ0_1 (2 waiting)
+  t=  188s  [J0_1] RECOVERY: turn 2/2 -> J0_2toJ0_1 (1 waiting)
+  t=  190s  ambulance at (580,598) speed 43 km/h
+  t=  193s  [J0_2] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {'J0_3toJ0_2': 3})
+  t=  193s  [J0_2] RECOVERY: turn 1/1 -> J0_3toJ0_2 (3 waiting)
+  t=  194s  [J0_3] PRE_CLEAR -> ALL_RED (ETA 8s, 0 queued ahead, lead 10s, ambulance road already green: True)
+  t=  196s  [J0_1] RECOVERY -> NORMAL (default signal program restored)
+  t=  196s  [J0_3] -> AMBULANCE_GREEN (whole approach green, everything else red)
+  t=  200s  ambulance at (755,598) speed 70 km/h
+  t=  201s  [J0_2] RECOVERY -> NORMAL (default signal program restored)
+  t=  203s  [J0_3] AMBULANCE_GREEN -> RECOVERY (turn order by queue: {})
+  t=  203s  [J0_3] RECOVERY -> NORMAL (default signal program restored)
+  t=  210s  ambulance at (948,598) speed 70 km/h
+
+SEED 10: baseline 173 s, corridor 92 s, saved 81 s (47%), cars 200/200, extra car wait +0.3 s
+
+===== SUMMARY OVER 10 SEEDS =====
+Ambulance time saved : mean 80.4 s (46%), min 77 s, max 82 s
+Extra waiting per car: mean +0.7 s
